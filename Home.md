@@ -47,3 +47,14 @@ Web Page:
 Technical Partner GitHub link: https://github.com/vp5dt/ICP_2_ASSIGNMENT
  
 Technical Partner Wiki link: https://github.com/vp5dt/ICP_2_ASSIGNMENT/wiki
+
+
+References:-
+
+[1]. https://jsfiddle.net/meghanagabhushan/t0fn3a6h
+
+[2]. http://api.wunderground.com/api/4bbbc25f4f5946dd/conditions/q/MO/kansas%20city.json
+
+[3]. https://www.w3schools.com/angular
+
+
